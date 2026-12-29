@@ -46,25 +46,86 @@ The `amdnet23-inference-checker.ipynb` notebook lets you upload real-life fundus
 
 ---
 
+## 📸 Demo — Real-Life Predictions
+
+Screenshots from the inference checker running on Kaggle (upload a fundus image → CNN, Transformer, and Ensemble predictions):
+
+### 1. Diabetes — Ensemble: 93.56%
+![Diabetes prediction](Output/Screenshot%202026-12-29%20212906.png)
+
+| Model | Prediction | Confidence |
+|-------|-----------|------------|
+| CNN (ConvNeXt-T) | DIABETES | 93.08% |
+| Transformer (DeiT-S) | DIABETES | 94.04% |
+| Ensemble (avg) | DIABETES | 93.56% |
+
+### 2. Cataract — Ensemble: 92.69%
+![Cataract prediction](Output/Screenshot%202026-12-29%20212928.png)
+
+| Model | Prediction | Confidence |
+|-------|-----------|------------|
+| CNN (ConvNeXt-T) | CATARACT | 92.71% |
+| Transformer (DeiT-S) | CATARACT | 92.68% |
+| Ensemble (avg) | CATARACT | 92.69% |
+
+### 3. Cataract — Ensemble: 93.00%
+![Cataract prediction](Output/Screenshot%202026-12-29%20212943.png)
+
+| Model | Prediction | Confidence |
+|-------|-----------|------------|
+| CNN (ConvNeXt-T) | CATARACT | 92.95% |
+| Transformer (DeiT-S) | CATARACT | 93.05% |
+| Ensemble (avg) | CATARACT | 93.00% |
+
+### 4. Normal — Ensemble: 89.06%
+![Normal prediction](Output/Screenshot%202026-12-29%20213004.png)
+
+| Model | Prediction | Confidence |
+|-------|-----------|------------|
+| CNN (ConvNeXt-T) | NORMAL | 92.27% |
+| Transformer (DeiT-S) | NORMAL | 85.86% |
+| Ensemble (avg) | NORMAL | 89.06% |
+
+### 5. Normal — Ensemble: 89.75%
+![Normal prediction](Output/Screenshot%202026-12-29%20213021.png)
+
+| Model | Prediction | Confidence |
+|-------|-----------|------------|
+| CNN (ConvNeXt-T) | NORMAL | 90.31% |
+| Transformer (DeiT-S) | NORMAL | 89.18% |
+| Ensemble (avg) | NORMAL | 89.75% |
+
+### 6. AMD — Ensemble: 72.41% (low-confidence flag shown)
+![AMD prediction](Output/Screenshot%202026-12-29%20213044.png)
+
+| Model | Prediction | Confidence |
+|-------|-----------|------------|
+| CNN (ConvNeXt-T) | AMD | 90.45% |
+| Transformer (DeiT-S) | AMD | 54.37% ⚠️ low confidence |
+| Ensemble (avg) | AMD | 72.41% |
+
+> The confidence threshold (`CONFIDENCE_THRESHOLD = 0.60`) flags uncertain predictions — see the Transformer column in the AMD example.
+
+---
+
 ## 📁 Repository Contents
 
 ```
 AMDNet23_Notebook/
-├── amdnet23-00-data-split.ipynb          # Data splitting (run once)
-├── amdnet23-01-cnn.ipynb                 # CNN training + 5-Fold CV
+├── amdnet23-00-data-split.ipynb           # Data splitting (run once)
+├── amdnet23-01-cnn.ipynb                  # CNN training + 5-Fold CV
 ├── 02-pretrained-transformer-models.ipynb # Transformer training + 5-Fold CV
-├── amdnet23-inference-checker.ipynb      # Inference checker (with Kaggle outputs)
-├── amdnet23-combined-inference-checker-clean.ipynb  # Clean version (no outputs)
-├── Output/                               # Screenshots from Kaggle run
+├── amdnet23-inference-checker.ipynb       # Inference checker (with Kaggle outputs)
+├── Output/                                # Screenshots from Kaggle run
 │   ├── Screenshot 2026-12-29 212906.png
 │   ├── Screenshot 2026-12-29 212928.png
 │   ├── Screenshot 2026-12-29 212943.png
 │   ├── Screenshot 2026-12-29 213004.png
 │   ├── Screenshot 2026-12-29 213021.png
 │   └── Screenshot 2026-12-29 213044.png
-├── README.md                             # This file
-├── requirements.txt                      # Python dependencies
-└── .gitignore                            # Git ignore rules
+├── README.md                              # This file
+├── requirements.txt                       # Python dependencies
+└── .gitignore                             # Git ignore rules
 ```
 
 ---
