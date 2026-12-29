@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.env
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model checkpoints (large files - use Git LFS or Kaggle inputs instead)
+*.pth
+*.pt
+*.ckpt
+*.bin
+
+# Output screenshots (optional - uncomment to track)
+# Output/*.png
