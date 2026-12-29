@@ -1,5 +1,7 @@
 # AMDNet23 — Fundus Image Disease Detection (CNN + Transformer)
 
+**Author:** Md. Ariful Islam Opi
+
 Complete repository for the AMDNet23 project: Age-Related Macular Degeneration (AMD) detection from retinal fundus images using CNNs and Vision Transformers.
 
 ## 📊 Dataset
